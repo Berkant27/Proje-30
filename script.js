@@ -1,19 +1,19 @@
-// 1. Gezegen Verileri (JSON Obje Yapısı) - DOĞRULANMIŞ VE STABİL GÖRSEL LİNKLERİ
+// 1. Gezegen Verileri (JSON Obje Yapısı) - GÖRSELLERİN ÇALIŞMA GARANTİSİ YÜKSEK STABİL LİNKLER
 const planets = {
     gunes: {
         name: "GÜNEŞ",
         desc: "Güneş Sistemi'nin kütle merkezidir ve enerji kaynağıdır. Yüksek ısıda plazmadan oluşur.",
-        temp: "5500°C", // Yüzey sıcaklığı
-        gravity: 27.9, // Dünya'nın 27.9 katı
-        // NASA SDO'dan doğrudan JPG linki
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_MPL.jpg/800px-The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_MPL.jpg" 
+        temp: "5500°C", 
+        gravity: 27.9, 
+        // GÜNEŞ: Güvenilir, doğrudan JPG linki
+        img: "https://upload.wikimedia.org/wikipedia/commons/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_MPL.jpg" 
     },
     merkur: {
         name: "MERKÜR",
         desc: "Güneş'e en yakın ve en küçük gezegendir. Uydusu yoktur ve yüzeyi kraterlerle doludur.",
-        temp: "167°C", // Ortalama
+        temp: "167°C",
         gravity: 0.38,
-        // NASA Messenger'dan doğrudan JPG linki
+        // MERKÜR: Güvenilir, doğrudan JPG linki
         img: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Mercury_in_color_-_Prockter07_centered.jpg" 
     },
     venus: {
@@ -21,23 +21,23 @@ const planets = {
         desc: "Karbondioksitli yoğun atmosferi nedeniyle en sıcak gezegendir. Sabah ve Akşam Yıldızı olarak da bilinir.",
         temp: "464°C",
         gravity: 0.91,
-        // NASA Magellan'dan doğrudan JPG linki
-        img: "https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Magellan.jpg"
+        // VENÜS: Güvenilir, doğrudan JPG linki
+        img: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-globus.jpg"
     },
     dunya: {
         name: "DÜNYA",
         desc: "Üzerinde yaşam olduğu bilinen tek gezegendir. %71'i sularla kaplıdır.",
         temp: "14°C",
-        gravity: 1, // Referans Değer
-        // Apollo 17'den doğrudan JPG linki
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/800px-The_Earth_seen_from_Apollo_17.jpg" 
+        gravity: 1, 
+        // DÜNYA: Güvenilir, doğrudan JPG linki
+        img: "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" 
     },
     ay: {
         name: "AY",
         desc: "Dünya'nın doğal uydusu. Dünya'daki gelgit olaylarında büyük rol oynar.",
         temp: "-20°C",
         gravity: 0.166,
-        // Tam Ay fotoğrafından doğrudan JPG linki
+        // AY: Güvenilir, doğrudan JPG linki
         img: "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg" 
     },
     mars: {
@@ -45,7 +45,7 @@ const planets = {
         desc: "Kızıl Gezegen olarak bilinir. İnce atmosferi ve devasa volkanları vardır.",
         temp: "-63°C",
         gravity: 0.38,
-        // Viking 1'den doğrudan JPG linki
+        // MARS: Güvenilir, doğrudan JPG linki
         img: "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" 
     },
     jupiter: {
@@ -53,7 +53,7 @@ const planets = {
         desc: "Güneş sisteminin en büyük gaz devi. Büyük Kırmızı Leke adı verilen kalıcı bir fırtınaya sahiptir.",
         temp: "-108°C",
         gravity: 2.4,
-        // Juno uzay aracından doğrudan JPG linki
+        // JÜPİTER: Güvenilir, doğrudan JPG linki
         img: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg" 
     },
     saturn: {
@@ -61,7 +61,7 @@ const planets = {
         desc: "Buz ve kayalardan oluşan devasa halka sistemiyle ünlüdür. Yoğunluğu sudan düşüktür.",
         temp: "-139°C",
         gravity: 1.06,
-        // Cassini'den doğrudan JPG linki
+        // SATÜRN: Güvenilir, doğrudan JPG linki
         img: "https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" 
     },
     uranus: {
@@ -69,7 +69,7 @@ const planets = {
         desc: "Buz devidir ve ekseni neredeyse yan yatmış durumdadır. Mavi-yeşil rengini metan gazına borçludur.",
         temp: "-195°C",
         gravity: 0.9,
-        // Hubble'dan doğrudan JPG linki
+        // URANÜS: Güvenilir, doğrudan JPG linki
         img: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Uranus_as_seen_by_NASA%27s_Hubble_Space_Telescope.jpg" 
     },
     neptun: {
@@ -77,7 +77,7 @@ const planets = {
         desc: "Güneş'e en uzak gezegendir. Güneş Sistemindeki en hızlı rüzgarlara sahiptir.",
         temp: "-201°C",
         gravity: 1.14,
-        // Voyager 2'den doğrudan JPG linki
+        // NEPTÜN: Güvenilir, doğrudan JPG linki
         img: "https://upload.wikimedia.org/wikipedia/commons/0/06/Neptune.jpg" 
     }
 };
